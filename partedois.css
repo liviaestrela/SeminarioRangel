@@ -1,0 +1,122 @@
+:root {
+    --primary-color: #000000;
+    --secundary-color: #181818;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#container{
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--primary-color);
+    background: linear-gradient(to top, rgb(28, 0, 154), black);
+    font-family: Arial, Helvetica, sans-serif;
+    flex-wrap: wrap;
+
+}
+header{
+    width: 100%;
+    height: 10%;
+}
+.pesquisa {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.pesquisa input{
+    width: 18%;
+    height: 100%;
+    border-radius: 12px;
+    border: none;
+    padding: 8px 14px;
+}
+main{
+    width: 100%;
+     display: flex;
+      background-color: var(--primary-color);
+      background: linear-gradient(to top, rgb(28, 0, 154), black);
+      
+}
+.square{
+    display: flex;
+
+    width: 40vh;
+    align-items: center;
+    justify-content: center;
+    margin-left: 50px;
+}
+.coracao {
+  font-size: 10rem;
+  padding: 30px;
+}
+.titulo{
+    display: flex;
+
+    width: 70%;
+    height: 70%;
+    margin-top: 50px;;
+}
+.tag{
+    width: 20vh;
+    height: 3vh;
+    text-align: center;
+}
+.name{
+
+    font-size: 5rem;
+    width: 100vh;
+    height: 20vh;
+    text-align: start;
+    padding-top: 40px;
+}
+nav{
+    height: 50%;  
+}
+
+.play{
+    height: 15vh;
+}
+.play img{
+    width: 8%;
+    height: 100%;
+}
+.play:hover {
+    transform: scale(1.02);
+}
+.list{
+    display: flex;
+    margin-top: 10px;
+    height: 33vh;
+        flex-direction: column;
+}
+.Musiquinha {
+    background-color: #00000044;
+    width: 100%;
+    height: 10vh;
+    border-radius: var(--radius);
+    text-align: center;
+    transition: transform .2s;
+    margin: 7px;
+}
+.Musiquinha img {
+    width: 100%;
+    height: 10vh;
+    border-radius: var(--radius);
+    margin-bottom: 10px;
+}
+
+.Musiquinha:hover {
+    transform: scale(1.05);
+}
+.capa{
+
+    height: 100%;
+    width: 10vh;
+    margin-left: 10vh;
+}
+.text{
+    font-size: 1rem;
+}

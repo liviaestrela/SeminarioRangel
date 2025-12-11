@@ -1,0 +1,345 @@
+* {
+    box-sizing: border-box;
+}
+:root{
+    --primary-color: #2f1478;
+}
+.container{
+    flex-direction: column;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient( rgb(76, 40, 134), rgb(0, 0, 0));
+}
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 8vh;
+    background-color: rgb(0, 0, 0);
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navegaçao{
+
+    width: 30vh;
+    height: 100%;
+    display: flex;
+    gap: 50px;
+   
+}
+.home{
+    width: 6vh;
+    height: 6vh;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    margin-top: -4px;
+
+}
+.spotifyicon{
+    width: 7vh;
+    height: 7vh;
+    justify-content: center;
+    align-items: center;
+    
+}
+.central{
+    display: flex;
+    align-items: center;
+
+}
+
+.search input{
+    background-color: black;
+    height: 6vh;
+    width: 40vh;
+    border-radius: 100px;
+}
+.perfil{
+    display: flex;
+    width: 18vh;
+    height: 100%;
+    justify-items: center;
+    justify-content: space-around;
+    align-items: center;
+}
+.sino{
+    font-size: 2rem;
+    justify-self: center;
+    margin-top: -7px;
+}
+.direita {
+    display: flex; 
+    align-items: center;
+}
+.profile{
+    border: 1px solid white;
+    display: flex;
+    width: 5vh;
+    height: 5vh;
+    border-radius: 100px;
+}
+.saida{
+    display: flex;
+    border: none;
+    width: 20vh;
+    height: 100%;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+.meio{
+    display: flex;
+
+}
+nav{
+    display: flex;
+    background-color: rgb(0, 0, 0);
+    width: 18vh;
+    height: 100%;
+    align-self: flex-start;
+    justify-content: center;
+}
+.list{
+
+    height: 94%;
+    width: 80%;
+    border-radius: 10px;
+    background-color: rgb(26, 15, 44);
+}
+.icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 16vh;
+    background-color:  rgb(26, 15, 44);
+    gap: 9px;
+}
+.bibli,.make{
+    font-size: 2rem;
+}
+
+.make{
+    height: 5vh;
+    width: 5vh;
+    border-radius: 100px;
+    background-color:  rgb(22, 13, 36);
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+}
+
+.playlists{
+    border-radius: 10px;
+    height: 78% ;
+    width: 100%;
+    gap: 10px;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    padding: 10px;
+}
+.play1,.play2,.play3, .play4,.play5,.play6{
+    border-radius: 10px;
+    height: 10vh;
+    width: 10vh;
+    max-width: 15vh;
+}
+.play1 img,.play2 img,.play3 img, .play4 img,.play5 img,.play6 img{
+    border-radius: 10px;
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+}
+main{
+    flex-direction: column;
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+.tremary{
+    padding: 10px;
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-evenly;
+    height: 10vh;
+    width: 60vh;
+    text-align: start;
+
+}
+
+.all, .musica, .podcast{
+    font-family:  monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    margin-top: 5px;
+    height: 80%;
+    width: 14vh; 
+    background-color:rgba(255, 255, 255, 0.233);
+    font-size: 1.3rem;
+}
+.recents{
+    padding-left:20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    justify-content: space-between;
+    width: 85%;
+    height: 30vh;
+}
+.mus1,.mus2,.mus3,.mus4,.mus5,.mus6,.mus7,.mus8{
+    background-color: rgb(22, 13, 36);
+    height: 45%;
+    width: 24%;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 1rem;
+    display:flex;
+    align-items: center;
+}
+.text{
+    font-family:  monospace;
+    padding-left: 20px;
+    font-size: 1.3rem;
+}
+.ft1,.ft2,.ft3,.ft4,.ft5,.ft6,.ft7,.ft8{
+    border-radius: 5px;
+    height:100%;
+    width: 8vh;
+    display: flex;
+    
+}
+.ft1 img,.ft2 img,.ft3 img,.ft4 img,.ft5 img,.ft6 img,.ft7 img,.ft8 img{
+    border-radius: 5px;
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+}
+.for{
+    margin-top:15px;
+    flex-direction: column;
+    display: flex;
+    height: 10vh;
+    width: 90%;
+}
+.subtext{
+    display: flex;
+    height: 50%;
+    width: 18vh;
+}
+.t{
+    font-size: 1.3rem;
+    font-family: monospace ;
+    margin-left: 20px;
+}
+.textP{
+    font-family: monospace ;
+    margin-left: 20px;
+    font-size: 1.8rem;
+}
+.plays{
+    display: flex;
+    height: 85%;
+    justify-content: space-around;
+    
+    
+}
+.plai1,.plai2,.plai3,.plai4,.plai5,.plai6{
+    display: flex;
+    height: 28vh;
+    width: 24vh;
+    border-radius: 10px;
+    background-color: rgb(13, 8, 17);
+    justify-content: center;
+}
+.cover1,.cover2,.cover3,.cover4,.cover5,.cover6,.cover7{
+    border-radius: 10px;
+    margin-top: 10px;
+    height: 65%;
+    width: 80%;
+    
+}
+.cover1 img, .cover2 img, .cover3 img, .cover4 img, .cover5 img, .cover6 img, .cover7 img{
+    border-radius: 5px;
+    height:100%;
+    width: 100%;
+    display: flex;
+}
+.desc{
+    margin-top: 20px;
+    font-family:  monospace;
+    font-size: 0.5rem;
+}
+footer{ 
+    display: flex;
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    height: 12vh;
+    justify-content: space-between;
+}
+.music{
+    display: flex;
+    height: 100%;
+    width: 58vh;
+    justify-content: space-around;
+
+}
+.capa{
+
+    height: 100%;
+    width: 13vh;
+    margin-left: 20px;
+}
+.capa img{
+    border-radius: 5px;
+    height:100%;
+    width: 100%;
+}
+.titulo{
+
+    justify-self: end;
+    margin-top: 7px;
+    width: 30vh;
+    height: 85%;
+}
+.name{
+    font-size: 1.5rem;
+    font-family:  monospace;
+}
+.arts{
+    font-size: 1rem;
+    font-family:  monospace;
+}
+.disco{
+    display: flex;
+    height: 100%;
+    width: 75vh;
+    font-size: 2.5rem;
+}
+.tempo{
+    margin-left: 30px;
+}
+
+
+.config{
+    height: 100%;
+    width: 50vh;
+}
